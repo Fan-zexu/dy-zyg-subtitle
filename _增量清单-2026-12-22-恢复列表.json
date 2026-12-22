@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-22",
+  "source_author": "治愈果（kakki在说啥）",
+  "coverage": "登录后已滚动至作品列表底部；主页计数512，实际独立视频链接513。旧库截止后82条，前次已处理14条，恢复列表增量68条，本清单仅列已实际交件的ID；后续持续追加，不代表68条全部完成。",
+  "pending_batch_count": 68,
+  "published_count": 10,
+  "items": [
+    {
+      "aweme_id": "7712423592369179940",
+      "source": "https://www.douyin.com/video/7712423592369179940",
+      "category": "💕 亲密关系与恋爱",
+      "repository_path": "💕 亲密关系与恋爱/选择伴侣，也要看关系中真正可用的余量（7712423592369179940）/原创摘要.md",
+      "commit": "9344937fbe9d53c83f6e40ba1c2294cb84cdd614",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7711657224136953123",
+      "source": "https://www.douyin.com/video/7711657224136953123",
+      "category": "🧠 心理学与认知",
+      "repository_path": "🧠 心理学与认知/把护脑理解为长期生活维护，而非一次性的补救（7711657224136953123）/原创摘要.md",
+      "commit": "5bc761f39abe1a852a20f3eb5a7ac6f3e5c5f8bb",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7710988830102310178",
+      "source": "https://www.douyin.com/video/7710988830102310178",
+      "category": "🚀 个人成长与认知升级",
+      "repository_path": "🚀 个人成长与认知升级/学方法，而不是复制高手的外观（7710988830102310178）/原创摘要.md",
+      "commit": "f5957a5b9a8d23a85b1053543d04b5ccd45032e2",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7709492682736946482",
+      "source": "https://www.douyin.com/video/7709492682736946482",
+      "category": "🚀 个人成长与认知升级",
+      "repository_path": "🚀 个人成长与认知升级/把自我怀疑拆成可处理的问题（7709492682736946482）/原创摘要.md",
+      "commit": "88281ff0e14dfac634097569682cea8b00fe2901",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7708392269694438690",
+      "source": "https://www.douyin.com/video/7708392269694438690",
+      "category": "🚀 个人成长与认知升级",
+      "repository_path": "🚀 个人成长与认知升级/潜力不是起点标签，而是持续调整的能力（7708392269694438690）/原创摘要.md",
+      "commit": "35537dc061beb6ac103e5af11d82e73039416d60",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7706877152269483377",
+      "source": "https://www.douyin.com/video/7706877152269483377",
+      "category": "🔍 人性与识人",
+      "repository_path": "🔍 人性与识人/先对齐关系期待，再讨论友情中的失望（7706877152269483377）/原创摘要.md",
+      "commit": "b0efc10773a46c548a0eb1bd2e08c0d731d22b7d",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7704567608092655354",
+      "source": "https://www.douyin.com/video/7704567608092655354",
+      "category": "🚀 个人成长与认知升级",
+      "repository_path": "🚀 个人成长与认知升级/把自我照顾接进日常，而不是等状态完美（7704567608092655354）/原创摘要.md",
+      "commit": "4be53ef02806d059968b097b58f326485bcd0b83",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7703945399892331705",
+      "source": "https://www.douyin.com/video/7703945399892331705",
+      "category": "🚀 个人成长与认知升级",
+      "repository_path": "🚀 个人成长与认知升级/学习不能只停在看懂：主动练习与心理预演（7703945399892331705）/原创摘要.md",
+      "commit": "1ff7f98e89594828673f279301a8b0ae2cc57d69",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7702782476838572026",
+      "source": "https://www.douyin.com/video/7702782476838572026",
+      "category": "💕 亲密关系与恋爱",
+      "repository_path": "💕 亲密关系与恋爱/关系初期，把心动与长期相处能力分开看（7702782476838572026）/原创摘要.md",
+      "commit": "f0c225027d05dec28d9a4fe5de54507c3c1cc507",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7691273776491635834",
+      "source": "https://www.douyin.com/video/7691273776491635834",
+      "category": "🚀 个人成长与认知升级",
+      "repository_path": "🚀 个人成长与认知升级/自我管理：区分复盘、发挥和恢复的时机（7691273776491635834）/原创摘要.md",
+      "commit": "bf224f3a70c19176f822124a29b1c09239181b4c",
+      "status": "原创学习摘要已提交并回读"
+    }
+  ]
+}
