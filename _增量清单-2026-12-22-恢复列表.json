@@ -3,7 +3,7 @@
   "source_author": "治愈果（kakki在说啥）",
   "coverage": "登录后已滚动至作品列表底部；主页计数512，实际独立视频链接513。旧库截止后82条，前次已处理14条，恢复列表增量68条，本清单仅列已实际交件的ID；后续持续追加，不代表68条全部完成。",
   "pending_batch_count": 68,
-  "published_count": 63,
+  "published_count": 66,
   "items": [
     {
       "aweme_id": "7712423592369179940",
@@ -507,6 +507,30 @@
       "category": "🧠 心理学与认知",
       "repository_path": "🧠 心理学与认知/从日常安排里减少注意力负担（7658999855260510203）/原创摘要.md",
       "commit": "638ad4fb5ccfe19e1e790022885a4b39b0c611c6",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7706149824017616163",
+      "source": "https://www.douyin.com/video/7706149824017616163",
+      "category": "💕 亲密关系与恋爱",
+      "repository_path": "💕 亲密关系与恋爱/从“条件好”到“相处合适”：把关系期待说具体（7706149824017616163）/原创摘要.md",
+      "commit": "74cf5daa5add18fc37db086a2a85ada6645f7eb7",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7670887332896145253",
+      "source": "https://www.douyin.com/video/7670887332896145253",
+      "category": "🔍 人性与识人",
+      "repository_path": "🔍 人性与识人/用八组特质组合，讨论自在而有边界的相处（7670887332896145253）/原创摘要.md",
+      "commit": "7e1db0a2e67df0055c7bb1ca63b605ada1425b4f",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7669047383112866746",
+      "source": "https://www.douyin.com/video/7669047383112866746",
+      "category": "🌱 情绪管理与心理健康",
+      "repository_path": "🌱 情绪管理与心理健康/从等待认可，转向有证据的信任与自主选择（7669047383112866746）/原创摘要.md",
+      "commit": "74a6f592ecc0703d4c5202e754e38ae7180f9a77",
       "status": "原创学习摘要已提交并回读"
     }
   ]
