@@ -3,7 +3,7 @@
   "source_author": "治愈果（kakki在说啥）",
   "coverage": "登录后已滚动至作品列表底部；主页计数512，实际独立视频链接513。旧库截止后82条，前次已处理14条，恢复列表增量68条，本清单仅列已实际交件的ID；后续持续追加，不代表68条全部完成。",
   "pending_batch_count": 68,
-  "published_count": 55,
+  "published_count": 63,
   "items": [
     {
       "aweme_id": "7712423592369179940",
@@ -443,6 +443,70 @@
       "category": "💕 亲密关系与恋爱",
       "repository_path": "💕 亲密关系与恋爱/信任既关于对方，也关于如何面对自己的期待（7666029231055555195）/原创摘要.md",
       "commit": "6a3d154f91754a1d1c630b2e80cdf3a1e37f3f8b",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7691322307760301221",
+      "source": "https://www.douyin.com/video/7691322307760301221",
+      "category": "💰 财富与职业",
+      "repository_path": "💰 财富与职业/把时间投入和关系选择放回自己的需要（7691322307760301221）/原创摘要.md",
+      "commit": "18e5ec387cd45bc4468be3f46716d4249216936f",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7672021667237173093",
+      "source": "https://www.douyin.com/video/7672021667237173093",
+      "category": "💕 亲密关系与恋爱",
+      "repository_path": "💕 亲密关系与恋爱/亲密关系中的能力：表达、理解与保留边界（7672021667237173093）/原创摘要.md",
+      "commit": "fe9258b808918b9f32c16f1930ae44e537a07b8b",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7665315998372030693",
+      "source": "https://www.douyin.com/video/7665315998372030693",
+      "category": "🔍 人性与识人",
+      "repository_path": "🔍 人性与识人/用清楚的边界替代急于证明自己（7665315998372030693）/原创摘要.md",
+      "commit": "3571bad9ced6ae571ad5a05a678ddc3e7fdb17c2",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7664239542073191099",
+      "source": "https://www.douyin.com/video/7664239542073191099",
+      "category": "✨ 哲学与灵性",
+      "repository_path": "✨ 哲学与灵性/困境中的坚持，也需要共同承担（7664239542073191099）/原创摘要.md",
+      "commit": "37a90e62820653fbc35cac69583b56f18880b877",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7662733995817989809",
+      "source": "https://www.douyin.com/video/7662733995817989809",
+      "category": "💕 亲密关系与恋爱",
+      "repository_path": "💕 亲密关系与恋爱/边界不等于拒绝协商，调整也不等于失去自我（7662733995817989809）/原创摘要.md",
+      "commit": "c8e380115fef491c29fc010f861888033a6d2cc9",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7661924385133419621",
+      "source": "https://www.douyin.com/video/7661924385133419621",
+      "category": "🧠 心理学与认知",
+      "repository_path": "🧠 心理学与认知/在评价之前，把标签与事实分开（7661924385133419621）/原创摘要.md",
+      "commit": "aa4c80f2f9adb09895ff761c1f6ec65c7ffa231b",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7659732857979660282",
+      "source": "https://www.douyin.com/video/7659732857979660282",
+      "category": "🔍 人性与识人",
+      "repository_path": "🔍 人性与识人/让相处规则可见：反馈、拒绝与边界（7659732857979660282）/原创摘要.md",
+      "commit": "83fbdf90018daed77013059513ee66933e2f9369",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7658999855260510203",
+      "source": "https://www.douyin.com/video/7658999855260510203",
+      "category": "🧠 心理学与认知",
+      "repository_path": "🧠 心理学与认知/从日常安排里减少注意力负担（7658999855260510203）/原创摘要.md",
+      "commit": "638ad4fb5ccfe19e1e790022885a4b39b0c611c6",
       "status": "原创学习摘要已提交并回读"
     }
   ]
