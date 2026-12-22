@@ -3,7 +3,7 @@
   "source_author": "治愈果（kakki在说啥）",
   "coverage": "登录后已滚动至作品列表底部；主页计数512，实际独立视频链接513。旧库截止后82条，前次已处理14条，恢复列表增量68条，本清单仅列已实际交件的ID；后续持续追加，不代表68条全部完成。",
   "pending_batch_count": 68,
-  "published_count": 28,
+  "published_count": 37,
   "items": [
     {
       "aweme_id": "7712423592369179940",
@@ -227,6 +227,78 @@
       "category": "🌱 情绪管理与心理健康",
       "repository_path": "🌱 情绪管理与心理健康/情绪困扰：把解释从单一原因扩展为多个方面（7667849234276721403）/原创摘要.md",
       "commit": "231ffd09f4bf43b6c9dd18124cb04122dfbbd8dc",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7687236103796286821",
+      "source": "https://www.douyin.com/video/7687236103796286821",
+      "category": "🌱 情绪管理与心理健康",
+      "repository_path": "🌱 情绪管理与心理健康/先觉察身体紧张，再给自己一点善意（7687236103796286821）/原创摘要.md",
+      "commit": "8e5f64a1738a312c118159d47b7fbbc6d1d67dd8",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7683844504924220593",
+      "source": "https://www.douyin.com/video/7683844504924220593",
+      "category": "💕 亲密关系与恋爱",
+      "repository_path": "💕 亲密关系与恋爱/照顾不只是付出，还要理解对方需要什么（7683844504924220593）/原创摘要.md",
+      "commit": "20a1990e262c4d73a659b820d428e23ab6f4891f",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7683509398199956923",
+      "source": "https://www.douyin.com/video/7683509398199956923",
+      "category": "🔍 人性与识人",
+      "repository_path": "🔍 人性与识人/低频社交也可以有温度（7683509398199956923）/原创摘要.md",
+      "commit": "82f2a62331927ceb993821bc9494dafc20de5b6a",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7682780715805559291",
+      "source": "https://www.douyin.com/video/7682780715805559291",
+      "category": "🔍 人性与识人",
+      "repository_path": "🔍 人性与识人/闲聊不是深谈的对立面（7682780715805559291）/原创摘要.md",
+      "commit": "5edf2160d409d86d4d764cb44e757abedd442847",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7678990704417535673",
+      "source": "https://www.douyin.com/video/7678990704417535673",
+      "category": "💕 亲密关系与恋爱",
+      "repository_path": "💕 亲密关系与恋爱/开始一段关系前，也看看彼此怎样处理结束（7678990704417535673）/原创摘要.md",
+      "commit": "1922b551d0d671fc7eeece55b9c3b95af4be5783",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7671295065184157041",
+      "source": "https://www.douyin.com/video/7671295065184157041",
+      "category": "💕 亲密关系与恋爱",
+      "repository_path": "💕 亲密关系与恋爱/分清各自责任，也保留共同协商的部分（7671295065184157041）/原创摘要.md",
+      "commit": "4e661e1a9879eb90a523d8eb992415c9dacdaaff",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7667907417510773371",
+      "source": "https://www.douyin.com/video/7667907417510773371",
+      "category": "🎬 电影与文化",
+      "repository_path": "🎬 电影与文化/从电影关系寓言看“被爱”与控制的区别（7667907417510773371）/原创摘要.md",
+      "commit": "895d027e4fc11984a34dd525143ea742cd8e7821",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7664894054165719737",
+      "source": "https://www.douyin.com/video/7664894054165719737",
+      "category": "🔍 人性与识人",
+      "repository_path": "🔍 人性与识人/清晰表达也需要留出理解空间（7664894054165719737）/原创摘要.md",
+      "commit": "1d3c8a2c68faaa8d131b54f46fecd33de12e9722",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7661147607422504634",
+      "source": "https://www.douyin.com/video/7661147607422504634",
+      "category": "💕 亲密关系与恋爱",
+      "repository_path": "💕 亲密关系与恋爱/关系低谷：先理解处境，再讨论需要（7661147607422504634）/原创摘要.md",
+      "commit": "bdeefd35b4c4efbc5a717286f4628ae1df806b5f",
       "status": "原创学习摘要已提交并回读"
     }
   ]
