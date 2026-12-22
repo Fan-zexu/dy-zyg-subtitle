@@ -3,7 +3,7 @@
   "source_author": "治愈果（kakki在说啥）",
   "coverage": "登录后已滚动至作品列表底部；主页计数512，实际独立视频链接513。旧库截止后82条，前次已处理14条，恢复列表增量68条，本清单仅列已实际交件的ID；后续持续追加，不代表68条全部完成。",
   "pending_batch_count": 68,
-  "published_count": 37,
+  "published_count": 44,
   "items": [
     {
       "aweme_id": "7712423592369179940",
@@ -299,6 +299,62 @@
       "category": "💕 亲密关系与恋爱",
       "repository_path": "💕 亲密关系与恋爱/关系低谷：先理解处境，再讨论需要（7661147607422504634）/原创摘要.md",
       "commit": "bdeefd35b4c4efbc5a717286f4628ae1df806b5f",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7681663945534362853",
+      "source": "https://www.douyin.com/video/7681663945534362853",
+      "category": "🎬 电影与文化",
+      "repository_path": "🎬 电影与文化/从归乡故事读出责任、克制与自我整合（7681663945534362853）/原创摘要.md",
+      "commit": "9da77ea5fdc783c564023f436e14e1d0d9741aab",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7679817621319820529",
+      "source": "https://www.douyin.com/video/7679817621319820529",
+      "category": "🧠 心理学与认知",
+      "repository_path": "🧠 心理学与认知/先辨认情绪，再决定怎样回应（7679817621319820529）/原创摘要.md",
+      "commit": "cb1e1492b6d3638eb4df59200a2689052ced8250",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7677934612680549489",
+      "source": "https://www.douyin.com/video/7677934612680549489",
+      "category": "🧠 心理学与认知",
+      "repository_path": "🧠 心理学与认知/情绪话题中的身体视角：睡眠与恢复（7677934612680549489）/原创摘要.md",
+      "commit": "24498da5b834c3d7ad4b58ee90b9bcf3ebd11ac1",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7673883702766854009",
+      "source": "https://www.douyin.com/video/7673883702766854009",
+      "category": "🧠 心理学与认知",
+      "repository_path": "🧠 心理学与认知/情绪练习的重点：少一点与自己的对抗（7673883702766854009）/原创摘要.md",
+      "commit": "6987f2815a43934e4a612c75ca347807fe48a633",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7670153539376850353",
+      "source": "https://www.douyin.com/video/7670153539376850353",
+      "category": "🧠 心理学与认知",
+      "repository_path": "🧠 心理学与认知/女性健康：把身体功能和真实不适放在审美之前（7670153539376850353）/原创摘要.md",
+      "commit": "ab8a07745ed2e7584d3effc900aad1e57f58ac36",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7664575648015207921",
+      "source": "https://www.douyin.com/video/7664575648015207921",
+      "category": "🚀 个人成长与认知升级",
+      "repository_path": "🚀 个人成长与认知升级/用五个观察角度整理自己的精力去向（7664575648015207921）/原创摘要.md",
+      "commit": "ea329fac7a0c5d488fe1cebe0531f3c3e1a967d4",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7660108048074110587",
+      "source": "https://www.douyin.com/video/7660108048074110587",
+      "category": "💕 亲密关系与恋爱",
+      "repository_path": "💕 亲密关系与恋爱/情绪很强烈，不等于关系更适合自己（7660108048074110587）/原创摘要.md",
+      "commit": "446c07fa0703058479b2c75d1d676b36f44c07de",
       "status": "原创学习摘要已提交并回读"
     }
   ]
