@@ -3,7 +3,7 @@
   "source_author": "治愈果（kakki在说啥）",
   "coverage": "登录后已滚动至作品列表底部；主页计数512，实际独立视频链接513。旧库截止后82条，前次已处理14条，恢复列表增量68条，本清单仅列已实际交件的ID；后续持续追加，不代表68条全部完成。",
   "pending_batch_count": 68,
-  "published_count": 10,
+  "published_count": 18,
   "items": [
     {
       "aweme_id": "7712423592369179940",
@@ -83,6 +83,70 @@
       "category": "🚀 个人成长与认知升级",
       "repository_path": "🚀 个人成长与认知升级/自我管理：区分复盘、发挥和恢复的时机（7691273776491635834）/原创摘要.md",
       "commit": "bf224f3a70c19176f822124a29b1c09239181b4c",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7705404344409618170",
+      "source": "https://www.douyin.com/video/7705404344409618170",
+      "category": "🔍 人性与识人",
+      "repository_path": "🔍 人性与识人/关系中的热情，需要与边界和一致性一起看（7705404344409618170）/原创摘要.md",
+      "commit": "757ff4fb6b2577a092ecfa29636e86f0758c0ac3",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7701708856536583099",
+      "source": "https://www.douyin.com/video/7701708856536583099",
+      "category": "✨ 哲学与灵性",
+      "repository_path": "✨ 哲学与灵性/从生命末期的叙述，重新看见陪伴与自主（7701708856536583099）/原创摘要.md",
+      "commit": "b1049afc370246874f414c7dcfc92bc0e5f6308b",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7700231422703681905",
+      "source": "https://www.douyin.com/video/7700231422703681905",
+      "category": "💕 亲密关系与恋爱",
+      "repository_path": "💕 亲密关系与恋爱/择偶也在选择一种长期相处的环境（7700231422703681905）/原创摘要.md",
+      "commit": "4a71bf11584d8eecb6f557a99c7bf2b10d610a1c",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7699497285898199013",
+      "source": "https://www.douyin.com/video/7699497285898199013",
+      "category": "🧠 心理学与认知",
+      "repository_path": "🧠 心理学与认知/把感受说清楚，也为自己保留边界（7699497285898199013）/原创摘要.md",
+      "commit": "c8230ce2c5b4f8f7ad721d0be080acff3fb1e528",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7698700161707701477",
+      "source": "https://www.douyin.com/video/7698700161707701477",
+      "category": "💕 亲密关系与恋爱",
+      "repository_path": "💕 亲密关系与恋爱/区分对人的了解与对关系的想象（7698700161707701477）/原创摘要.md",
+      "commit": "47922e5aa60376e3dea119d412322aa8a3f1d536",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7693897238229771385",
+      "source": "https://www.douyin.com/video/7693897238229771385",
+      "category": "🧠 心理学与认知",
+      "repository_path": "🧠 心理学与认知/理解人的困难，不把痛苦归咎于不够努力（7693897238229771385）/原创摘要.md",
+      "commit": "686e53dc4aee4554f02f9c4a15136f4c7c151115",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7685740973787551141",
+      "source": "https://www.douyin.com/video/7685740973787551141",
+      "category": "🚀 个人成长与认知升级",
+      "repository_path": "🚀 个人成长与认知升级/认识自己：把价值、兴趣和能力分别找出来（7685740973787551141）/原创摘要.md",
+      "commit": "1ed20079a743e0128a20f87df69503353d14d341",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7680415728595883769",
+      "source": "https://www.douyin.com/video/7680415728595883769",
+      "category": "🌱 情绪管理与心理健康",
+      "repository_path": "🌱 情绪管理与心理健康/不把情绪困扰全部归结为意志力（7680415728595883769）/原创摘要.md",
+      "commit": "202cb503b76cc254012c33cc7a1362999fd73b52",
       "status": "原创学习摘要已提交并回读"
     }
   ]
