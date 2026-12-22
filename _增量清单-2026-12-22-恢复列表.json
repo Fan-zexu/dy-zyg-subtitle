@@ -3,7 +3,7 @@
   "source_author": "治愈果（kakki在说啥）",
   "coverage": "登录后已滚动至作品列表底部；主页计数512，实际独立视频链接513。旧库截止后82条，前次已处理14条，恢复列表增量68条，本清单仅列已实际交件的ID；后续持续追加，不代表68条全部完成。",
   "pending_batch_count": 68,
-  "published_count": 44,
+  "published_count": 55,
   "items": [
     {
       "aweme_id": "7712423592369179940",
@@ -355,6 +355,94 @@
       "category": "💕 亲密关系与恋爱",
       "repository_path": "💕 亲密关系与恋爱/情绪很强烈，不等于关系更适合自己（7660108048074110587）/原创摘要.md",
       "commit": "446c07fa0703058479b2c75d1d676b36f44c07de",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7702382183604872561",
+      "source": "https://www.douyin.com/video/7702382183604872561",
+      "category": "🚀 个人成长与认知升级",
+      "repository_path": "🚀 个人成长与认知升级/长期投入需要复盘，不是比谁更能硬撑（7702382183604872561）/原创摘要.md",
+      "commit": "7eaf80f5f91092ffd46f9ebf14af74631b1f0bbe",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7697991474026407033",
+      "source": "https://www.douyin.com/video/7697991474026407033",
+      "category": "🎤 名人访谈与解读",
+      "repository_path": "🎤 名人访谈与解读/人生方向：从自身经历与对他人的影响中寻找线索（7697991474026407033）/原创摘要.md",
+      "commit": "012650fbe45cd23e451ad5785368bddd335be95f",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7697270138646980773",
+      "source": "https://www.douyin.com/video/7697270138646980773",
+      "category": "🔍 人性与识人",
+      "repository_path": "🔍 人性与识人/留意关系中的差别对待，也把关注留给自己（7697270138646980773）/原创摘要.md",
+      "commit": "e1268f772728dd3dbf72cfef03398d19b0c40ebe",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7677189332609260145",
+      "source": "https://www.douyin.com/video/7677189332609260145",
+      "category": "🎤 名人访谈与解读",
+      "repository_path": "🎤 名人访谈与解读/从访谈评论看表达如何留下距离感（7677189332609260145）/原创摘要.md",
+      "commit": "6a4e30d77c83bb7a5fd587bdefab090db1c8c6f0",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7674619817194196857",
+      "source": "https://www.douyin.com/video/7674619817194196857",
+      "category": "💕 亲密关系与恋爱",
+      "repository_path": "💕 亲密关系与恋爱/稳定的亲密关系，既容得下靠近也容得下差异（7674619817194196857）/原创摘要.md",
+      "commit": "2157075cf089c9fce31e909ba37af098135c5631",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7673464501379330289",
+      "source": "https://www.douyin.com/video/7673464501379330289",
+      "category": "🚀 个人成长与认知升级",
+      "repository_path": "🚀 个人成长与认知升级/心理预演、注意力与适合自己的标准（7673464501379330289）/原创摘要.md",
+      "commit": "7fb68c9278de471c10aa2f4255259760dd9015bd",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7673022589891364709",
+      "source": "https://www.douyin.com/video/7673022589891364709",
+      "category": "🌱 情绪管理与心理健康",
+      "repository_path": "🌱 情绪管理与心理健康/照顾自己，不必只等待他人回应（7673022589891364709）/原创摘要.md",
+      "commit": "6f858eab4769840e1418dbfbe78d9200894c40c7",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7669786714290680505",
+      "source": "https://www.douyin.com/video/7669786714290680505",
+      "category": "💕 亲密关系与恋爱",
+      "repository_path": "💕 亲密关系与恋爱/不把下一步生活完全系在对方的道歉上（7669786714290680505）/原创摘要.md",
+      "commit": "45518dfd24d5d4ece5c071ecaa74e5552e37a2d2",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7667150306123216059",
+      "source": "https://www.douyin.com/video/7667150306123216059",
+      "category": "🧠 心理学与认知",
+      "repository_path": "🧠 心理学与认知/用“能量预算”视角观察疲惫，而不是责怪自己（7667150306123216059）/原创摘要.md",
+      "commit": "79c3d41d1a5ce03c3f7aed654fa5e7844ed9d98f",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7666810966319089125",
+      "source": "https://www.douyin.com/video/7666810966319089125",
+      "category": "🚀 个人成长与认知升级",
+      "repository_path": "🚀 个人成长与认知升级/用具体经历寻找兴趣，而不是等待一个完美答案（7666810966319089125）/原创摘要.md",
+      "commit": "d55ede09284fa7049c8802226e1d2db809e16f80",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7666029231055555195",
+      "source": "https://www.douyin.com/video/7666029231055555195",
+      "category": "💕 亲密关系与恋爱",
+      "repository_path": "💕 亲密关系与恋爱/信任既关于对方，也关于如何面对自己的期待（7666029231055555195）/原创摘要.md",
+      "commit": "6a3d154f91754a1d1c630b2e80cdf3a1e37f3f8b",
       "status": "原创学习摘要已提交并回读"
     }
   ]
