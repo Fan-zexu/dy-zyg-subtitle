@@ -3,7 +3,7 @@
   "source_author": "治愈果（kakki在说啥）",
   "coverage": "登录后已滚动至作品列表底部；主页计数512，实际独立视频链接513。旧库截止后82条，前次已处理14条，恢复列表增量68条，本清单仅列已实际交件的ID；后续持续追加，不代表68条全部完成。",
   "pending_batch_count": 68,
-  "published_count": 19,
+  "published_count": 28,
   "items": [
     {
       "aweme_id": "7712423592369179940",
@@ -155,6 +155,78 @@
       "category": "🌱 情绪管理与心理健康",
       "repository_path": "🌱 情绪管理与心理健康/看见旧经历与当下情绪之间的联系（7684995408779060985）/原创摘要.md",
       "commit": "b2066c95a4dedeff7c437726877f76332bab7941",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7696149593955922937",
+      "source": "https://www.douyin.com/video/7696149593955922937",
+      "category": "✨ 哲学与灵性",
+      "repository_path": "✨ 哲学与灵性/人生转折里，外部偶然与个人反应如何交织（7696149593955922937）/原创摘要.md",
+      "commit": "32b8a82afb404daa9d93151506a01001e3041d64",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7694972063661421819",
+      "source": "https://www.douyin.com/video/7694972063661421819",
+      "category": "🚀 个人成长与认知升级",
+      "repository_path": "🚀 个人成长与认知升级/着急完成一件事时，先辨认它背后的愿望（7694972063661421819）/原创摘要.md",
+      "commit": "4bb0d0f5893f946f0604151ff2d035d636cb5a30",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7693171284045971633",
+      "source": "https://www.douyin.com/video/7693171284045971633",
+      "category": "🧠 心理学与认知",
+      "repository_path": "🧠 心理学与认知/把“世界如界面”当作反思视角的比喻（7693171284045971633）/原创摘要.md",
+      "commit": "3e6c03ae1fc08ddb7ccd36a43d2aabc623d9208e",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7690567573852000442",
+      "source": "https://www.douyin.com/video/7690567573852000442",
+      "category": "🔍 人性与识人",
+      "repository_path": "🔍 人性与识人/说明自己的选择，不等于向所有人申请认可（7690567573852000442）/原创摘要.md",
+      "commit": "6421ab5683f8b2e105005fb3b31875b40a5c85a7",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7689422462291149241",
+      "source": "https://www.douyin.com/video/7689422462291149241",
+      "category": "🚀 个人成长与认知升级",
+      "repository_path": "🚀 个人成长与认知升级/别把他人的描述当成完整世界（7689422462291149241）/原创摘要.md",
+      "commit": "ebcb014c13b49f17e7fc27a1198ae24a6a7107f6",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7688667457796836602",
+      "source": "https://www.douyin.com/video/7688667457796836602",
+      "category": "🧠 心理学与认知",
+      "repository_path": "🧠 心理学与认知/留意好听的话是否给人安排了固定角色（7688667457796836602）/原创摘要.md",
+      "commit": "aeb21efce49df62603266e909cf7d3155d2e317b",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7680869331228029541",
+      "source": "https://www.douyin.com/video/7680869331228029541",
+      "category": "💕 亲密关系与恋爱",
+      "repository_path": "💕 亲密关系与恋爱/长期关系：重新认识熟悉的人（7680869331228029541）/原创摘要.md",
+      "commit": "226bc8ca8e28976d0721b4ca248b63a5ac8cfcd8",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7675718581431105913",
+      "source": "https://www.douyin.com/video/7675718581431105913",
+      "category": "🌱 情绪管理与心理健康",
+      "repository_path": "🌱 情绪管理与心理健康/等待回复时，区分信息需要与反复求安心（7675718581431105913）/原创摘要.md",
+      "commit": "f89dbe73456cd39408170233044e86a192ce0df3",
+      "status": "原创学习摘要已提交并回读"
+    },
+    {
+      "aweme_id": "7667849234276721403",
+      "source": "https://www.douyin.com/video/7667849234276721403",
+      "category": "🌱 情绪管理与心理健康",
+      "repository_path": "🌱 情绪管理与心理健康/情绪困扰：把解释从单一原因扩展为多个方面（7667849234276721403）/原创摘要.md",
+      "commit": "231ffd09f4bf43b6c9dd18124cb04122dfbbd8dc",
       "status": "原创学习摘要已提交并回读"
     }
   ]
